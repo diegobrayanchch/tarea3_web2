@@ -1,0 +1,142 @@
+*{
+    padding: 5px;
+   
+}
+body{
+   margin: 0;
+}
+.padre{
+    background-color: #121212;
+   display: grid;
+   grid-gap: 10px;
+   grid-template-areas: "caja1 caja1 caja1"
+                        "caja2 caja3 caja4"
+                        "caja5 caja5 caja6"
+                        "caja5 caja5 caja7"
+                        "caja5 caja5 caja8"
+                        "caja9 caja10 caja11"
+                        "caja9 caja12 caja11"
+   
+   
+   
+   
+   
+   ;
+   width: 100%;
+   min-height: 95vh;
+}
+.caja1{
+    background-color: #F4F1EA;
+    grid-area: caja1;
+}
+.caja2{
+    background-color: #F4F1EA;
+    grid-area: caja2;
+}
+.caja3{
+    background-color: #F4F1EA;
+    grid-area: caja3;
+}
+.caja4{
+    background-color: #F4F1EA;
+    grid-area: caja4;
+}
+.caja5{
+    background-color: #F4F1EA;
+    grid-area: caja5;
+}
+.caja6{
+    background-color: #F4F1EA;
+    grid-area: caja6;
+}
+.caja7{
+    background-color: #F4F1EA;
+    grid-area: caja7;
+}
+.caja8{
+    background-color: #F4F1EA;
+    grid-area: caja8;
+}
+.caja9{
+    background-color: #F4F1EA;
+    grid-area: caja9;
+}
+.caja10{
+    background-color: #F4F1EA;
+    grid-area: caja10;
+}
+.caja11{
+    background-color: #F4F1EA;
+    grid-area: caja11;
+}
+.caja12{
+    background-color: #F4F1EA;
+    grid-area: caja12;
+}
+.oreja1{
+    background-color: burlywood;
+    border-radius: 20px;
+    width: 20px;
+    height: 20px;
+    position: absolute;
+   
+    left: 30%;
+   
+}
+.oreja2{
+    background-color: burlywood;
+    border-radius: 20px;
+    width: 20px;
+    height: 20px;
+     position: absolute;
+   
+    left: 35%;
+
+}
+.cara{
+     background-color: burlywood;
+    border-radius: 43px;
+    width: 45px;
+    height: 43px;
+     position: absolute;
+    top: 37%;
+    left: 31.5%;
+}
+
+.cuerpo{
+    background-color: burlywood;
+    border-radius: 80px;
+    width: 80px;
+    height: 80px;
+     position: absolute;
+    top: 46%;
+    left: 30.5%;
+}
+
+.ojo1{
+    background-color: rgb(19, 19, 19);
+    border-radius: 10px;
+    width: 3px;
+    height: 3px;
+     position: absolute;
+    top: 20%;
+    left: 20%;
+}
+.ojo2{
+    background-color: rgb(19, 19, 19);
+    border-radius: 10px;
+    width: 3px;
+    height: 3px;
+     position: absolute;
+    top: 20%;
+    left: 60%;
+}
+.boca{
+    background-color: rgb(235, 12, 12);
+    border-radius: 15px 15px 10px 10px;
+    width: 5px;
+    height: 3px;
+     position: absolute;
+    top: 55%;
+    left: 40%; 
+}
